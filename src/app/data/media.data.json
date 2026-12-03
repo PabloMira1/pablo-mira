@@ -1,0 +1,762 @@
+{
+ "general": [
+  {
+   "type": "image",
+   "src": "media/photo-009.webp",
+   "alt": "Fotograf?a personal 009"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-027.webp",
+   "alt": "Fotograf?a personal 027"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-031.webp",
+   "alt": "Fotograf?a personal 031"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-041.webp",
+   "alt": "Fotograf?a personal 041"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-042.webp",
+   "alt": "Fotograf?a personal 042"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-047.webp",
+   "alt": "Fotograf?a personal 047"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-052.webp",
+   "alt": "Fotograf?a personal 052"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-053.webp",
+   "alt": "Fotograf?a personal 053"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-054.webp",
+   "alt": "Fotograf?a personal 054"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-058.webp",
+   "alt": "Fotograf?a personal 058"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-059.webp",
+   "alt": "Fotograf?a personal 059"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-068.webp",
+   "alt": "Fotograf?a personal 068"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-070.webp",
+   "alt": "Fotograf?a personal 070"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-071.webp",
+   "alt": "Fotograf?a personal 071"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-078.webp",
+   "alt": "Fotograf?a personal 078"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-082.webp",
+   "alt": "Fotograf?a personal 082"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-091.webp",
+   "alt": "Fotograf?a personal 091"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-101.webp",
+   "alt": "Fotograf?a personal 101"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-106.webp",
+   "alt": "Fotograf?a personal 106"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-111.webp",
+   "alt": "Fotograf?a personal 111"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-112.webp",
+   "alt": "Fotograf?a personal 112"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-118.webp",
+   "alt": "Fotograf?a personal 118"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-122.webp",
+   "alt": "Fotograf?a personal 122"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-125.webp",
+   "alt": "Fotograf?a personal 125"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-127.webp",
+   "alt": "Fotograf?a personal 127"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-129.webp",
+   "alt": "Fotograf?a personal 129"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-130.webp",
+   "alt": "Fotograf?a personal 130"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-133.webp",
+   "alt": "Fotograf?a personal 133"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-136.webp",
+   "alt": "Fotograf?a personal 136"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-138.webp",
+   "alt": "Fotograf?a personal 138"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-003.webp",
+   "alt": "Gym session"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-140.webp",
+   "alt": "Entrenamiento"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-141.webp",
+   "alt": "Entrenamiento"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-061.webp",
+   "alt": "Entrenamiento"
+  }
+ ],
+ "gym": [
+  {
+   "type": "image",
+   "src": "media/photo-039.webp",
+   "alt": "Entrenamiento"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-023.webp",
+   "alt": "Entrenamiento"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-057.webp",
+   "alt": "Entrenamiento"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-062.webp",
+   "alt": "Entrenamiento"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-072.webp",
+   "alt": "Entrenamiento"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-074.webp",
+   "alt": "Entrenamiento"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-075.webp",
+   "alt": "Entrenamiento"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-084.webp",
+   "alt": "Entrenamiento"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-085.webp",
+   "alt": "Entrenamiento"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-108.webp",
+   "alt": "Entrenamiento"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-114.webp",
+   "alt": "Entrenamiento"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-115.webp",
+   "alt": "Entrenamiento"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-139.webp",
+   "alt": "Entrenamiento"
+  }
+ ],
+ "cats": [
+  {
+   "type": "video",
+   "src": "media/video-001.mp4",
+   "poster": "media/poster-video-001.jpg",
+   "alt": "Gato (video)"
+  },
+  {
+   "type": "video",
+   "src": "media/video-005.mp4",
+   "poster": "media/poster-video-005.jpg",
+   "alt": "Gato (video)"
+  },
+  {
+   "type": "video",
+   "src": "media/video-006.mp4",
+   "poster": "media/poster-video-006.jpg",
+   "alt": "Gato (video)"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-005.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-007.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-011.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-013.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-018.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-028.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-033.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-040.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-049.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-051.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-055.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-056.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-063.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-064.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-073.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-079.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-083.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-092.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-098.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-100.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-103.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-104.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-105.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-109.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-117.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-119.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-124.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-126.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-128.webp",
+   "alt": "Gato"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-142.webp",
+   "alt": "Gato"
+  }
+ ],
+ "caminadas": [
+  {
+   "type": "video",
+   "src": "media/video-002.mp4",
+   "poster": "media/poster-video-002.jpg",
+   "alt": "Paisaje (video)"
+  },
+  {
+   "type": "video",
+   "src": "media/video-003.mp4",
+   "poster": "media/poster-video-003.jpg",
+   "alt": "Paisaje (video)"
+  },
+  {
+   "type": "video",
+   "src": "media/video-004.mp4",
+   "poster": "media/poster-video-004.jpg",
+   "alt": "Paisaje (video)"
+  },
+  {
+   "type": "video",
+   "src": "media/video-007.mp4",
+   "poster": "media/poster-video-007.jpg",
+   "alt": "Paisaje (video)"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-001.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-002.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-004.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-006.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-008.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-010.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-012.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-014.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-015.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-016.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-017.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-019.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-020.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-021.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-022.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-024.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-025.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-026.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-029.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-030.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-032.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-034.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-035.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-036.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-037.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-038.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-043.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-044.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-045.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-046.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-048.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-050.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-060.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-065.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-066.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-067.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-069.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-076.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-077.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-080.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-081.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-086.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-087.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-088.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-089.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-090.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-093.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-094.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-095.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-096.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-097.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-099.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-102.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-107.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-110.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-113.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-116.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-120.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-121.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-123.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-131.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-132.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-134.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-135.webp",
+   "alt": "Caminada"
+  },
+  {
+   "type": "image",
+   "src": "media/photo-137.webp",
+   "alt": "Caminada"
+  }
+ ]
+}

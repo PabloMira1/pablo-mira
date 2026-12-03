@@ -1,0 +1,17 @@
+@if (items().length > 0) {
+  <div class="media-heading"><span class="eyebrow">{{ label() }}</span><span class="mono muted">{{ items().length }}</span></div>
+  <div class="media-grid">
+    @for (item of visibleItems(); track item.src) {
+      @if (item.type === 'video') {
+        <video controls preload="none" playsinline [src]="item.src" [poster]="item.poster" [attr.aria-label]="item.alt"></video>
+      } @else {
+        <a class="media-link" [href]="item.src" target="_blank" rel="noopener noreferrer">
+          <img [src]="item.src" [alt]="item.alt" loading="lazy" decoding="async">
+        </a>
+      }
+    }
+  </div>
+  @if (visibleItems().length < items().length) {
+    <button type="button" class="media-more" (click)="showMore()">{{ i18n.text('gallery.more') }} · +{{ items().length - visibleItems().length }}</button>
+  }
+}

@@ -1,0 +1,46 @@
+<div class="page-shell">
+  <app-site-header></app-site-header>
+
+  <main>
+    <section class="intro-row" aria-label="Introduction">
+      <span class="eyebrow"><span class="status-dot"></span>{{ i18n.text('walks.intro') }}</span>
+      <span class="mono muted">{{ i18n.text('walks.sectionLabel') }}</span>
+    </section>
+
+    <section class="section-grid">
+      <article class="card walk-cover-card">
+        <div class="card-heading">
+          <div><span class="eyebrow">{{ i18n.text('walks.eyebrow') }}</span><h1 class="section-title">{{ i18n.text('walks.pageTitle') }}</h1></div>
+          <span class="icon-bubble" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg></span>
+        </div>
+        <p class="section-lead">{{ i18n.text('walks.pageLead') }}</p>
+        <div class="walk-visual" [class.playing]="ambientActive()" (click)="toggleAmbient($event)">
+          <video src="media/video-003.mp4" poster="media/poster-video-003.jpg" muted loop playsinline preload="metadata" [controls]="ambientActive()" [attr.aria-label]="i18n.text('walks.play')" (play)="onAmbientPlay()" (pause)="onAmbientPause()"></video>
+          @if (!ambientActive()) {
+            <span class="play-hint" aria-hidden="true">▶</span>
+          }
+          <span class="video-state mono" [class.paused]="!ambientPlaying()">{{ ambientPlaying() ? 'EN EJECUCIÓN' : 'EN PAUSA' }}</span>
+        </div>
+        <div class="walk-videos">
+          @for (v of walkVideos; track v.id) {
+            <button type="button" class="walk-video-tile" [class.playing]="activeVideo() === v.id" [attr.aria-label]="i18n.text('walks.play')" (click)="playVideo($event, v.id)">
+              <video [src]="v.src" [poster]="v.poster" [controls]="activeVideo() === v.id" muted preload="metadata" playsinline></video>
+              @if (activeVideo() !== v.id) {
+                <span class="play-overlay" aria-hidden="true">▶</span>
+              }
+            </button>
+          }
+        </div>
+        <p class="quote">{{ i18n.text('walks.quote') }}</p>
+        <span class="mono muted">{{ i18n.text('walks.caption') }}</span>
+      </article>
+
+      <app-media-gallery [items]="walkItems" [label]="i18n.text('walks.gallery')"></app-media-gallery>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>{{ i18n.text('footer.made') }}</span>
+    <span class="footer-right"><span class="footer-dot"></span>{{ i18n.text('footer.availability') }}<span class="footer-year">© {{ year }}</span></span>
+  </footer>
+</div>

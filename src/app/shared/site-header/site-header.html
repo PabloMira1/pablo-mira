@@ -1,0 +1,30 @@
+<header class="topbar">
+  <a class="wordmark" [routerLink]="'/'" aria-label="Pablo Mira, inicio">PMB<span>//</span></a>
+  <nav class="nav-links" aria-label="Secciones">
+    <a [routerLink]="'/'" [routerLinkActive]="['active']">{{ i18n.text('nav.home') }}</a>
+    <a [routerLink]="'/gym'" [routerLinkActive]="['active']">{{ i18n.text('nav.gym') }}</a>
+    <a [routerLink]="'/walks'" [routerLinkActive]="['active']">{{ i18n.text('nav.walks') }}</a>
+    <a [routerLink]="'/cats'" [routerLinkActive]="['active']">{{ i18n.text('nav.cats') }}</a>
+  </nav>
+  <div class="header-actions">
+    <div class="language-switch" aria-label="Language">
+      <button type="button" [class.active]="i18n.language() === 'es'" (click)="i18n.setLanguage('es')" aria-label="Cambiar idioma a español">ES</button>
+      <span aria-hidden="true">/</span>
+      <button type="button" [class.active]="i18n.language() === 'en'" (click)="i18n.setLanguage('en')" aria-label="Switch language to English">EN</button>
+    </div>
+    <button class="theme-toggle" type="button" (click)="theme.toggle()" [attr.aria-label]="i18n.text(theme.isDark() ? 'theme.light' : 'theme.dark')">
+      @if (theme.isDark()) {
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+      } @else {
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13A8.5 8.5 0 0 1 11 3.1 8.5 8.5 0 1 0 20.9 13Z"/></svg>
+      }
+      <span>{{ i18n.text(theme.isDark() ? 'theme.dark' : 'theme.light') }}</span>
+    </button>
+  </div>
+</header>
+<nav class="mobile-nav-bar" aria-label="Secciones">
+  <a [routerLink]="'/'" [routerLinkActive]="['active']">{{ i18n.text('nav.home') }}</a>
+  <a [routerLink]="'/gym'" [routerLinkActive]="['active']">{{ i18n.text('nav.gym') }}</a>
+  <a [routerLink]="'/walks'" [routerLinkActive]="['active']">{{ i18n.text('nav.walks') }}</a>
+  <a [routerLink]="'/cats'" [routerLinkActive]="['active']">{{ i18n.text('nav.cats') }}</a>
+</nav>

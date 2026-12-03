@@ -1,0 +1,45 @@
+<div class="page-shell">
+  <app-site-header></app-site-header>
+
+  <main>
+    <section class="intro-row" aria-label="Introduction">
+      <span class="eyebrow"><span class="status-dot"></span>{{ i18n.text('gym.intro') }}</span>
+      <span class="mono muted">{{ i18n.text('gym.sectionLabel') }}</span>
+    </section>
+
+    <section class="section-grid gym-section">
+      <article class="card gym-cover-card">
+        <div class="card-heading">
+          <div><span class="eyebrow">{{ i18n.text('gym.eyebrow') }}</span><h1 class="section-title">{{ i18n.text('gym.pageTitle') }}</h1></div>
+          <span class="icon-bubble" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.5 6.5v11m11-11v11M3 9v6m18-6v6M6.5 12h11"/></svg></span>
+        </div>
+        <p class="section-lead">{{ i18n.text('gym.pageLead') }}</p>
+        <div class="gym-quote-block">
+          <p class="quote">{{ i18n.text('gym.quote') }}</p>
+          <span class="mono muted">{{ i18n.text('gym.caption') }}</span>
+        </div>
+      </article>
+
+      <div class="section-side">
+        <div class="media-heading"><span class="eyebrow">{{ i18n.text('gym.videos') }}</span><span class="mono muted">{{ gymVideos.length }}</span></div>
+        <div class="walk-videos">
+          @for (v of gymVideos; track v) {
+            <button type="button" class="walk-video-tile" [class.playing]="activeVideo() === v.src" [attr.aria-label]="i18n.text('gym.play')" (click)="playVideo($event, v.src)">
+              <video [src]="v.src" [poster]="v.poster" [controls]="activeVideo() === v.src" muted preload="metadata" playsinline></video>
+              @if (activeVideo() !== v.src) {
+                <span class="play-overlay" aria-hidden="true">▶</span>
+              }
+            </button>
+          }
+        </div>
+      </div>
+
+      <app-media-gallery [items]="gymItems" [label]="i18n.text('gym.gallery')"></app-media-gallery>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>{{ i18n.text('footer.made') }}</span>
+    <span class="footer-right"><span class="footer-dot"></span>{{ i18n.text('footer.availability') }}<span class="footer-year">© {{ year }}</span></span>
+  </footer>
+</div>

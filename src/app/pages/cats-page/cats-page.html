@@ -1,0 +1,59 @@
+<div class="page-shell">
+  <app-site-header></app-site-header>
+
+  <main>
+    <section class="intro-row" aria-label="Introduction">
+      <span class="eyebrow"><span class="status-dot"></span>{{ i18n.text('cats.intro') }}</span>
+      <span class="mono muted">{{ i18n.text('cats.sectionLabel') }}</span>
+    </section>
+
+    <section class="section-grid">
+      <article class="card cat-cover-card">
+        <div class="card-heading">
+          <div><span class="eyebrow">{{ i18n.text('cats.eyebrow') }}</span><h1 class="section-title">{{ i18n.text('cats.pageTitle') }}</h1></div>
+          <span class="icon-bubble" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="16.5" rx="6.5" ry="4.5"/><ellipse cx="5.5" cy="9" rx="2" ry="2.8"/><ellipse cx="10" cy="6.5" rx="2" ry="2.8"/><ellipse cx="15" cy="6.5" rx="2" ry="2.8"/><ellipse cx="19" cy="9" rx="2" ry="2.8"/></svg></span>
+        </div>
+        <p class="section-lead">{{ i18n.text('cats.pageLead') }}</p>
+
+        @if (ambientCat) {
+          @if (ambientCat.type === 'video') {
+            <div class="walk-visual">
+              <video [src]="ambientCat.src" autoplay muted loop playsinline preload="metadata" [attr.aria-label]="ambientCat.name"></video>
+              <span class="cat-name">{{ ambientCat.name }}</span>
+            </div>
+          } @else {
+            <a class="walk-visual" [href]="ambientCat.src" target="_blank" rel="noopener noreferrer" [attr.aria-label]="ambientCat.name">
+              <img [src]="ambientCat.src" [alt]="ambientCat.name">
+              <span class="cat-name">{{ ambientCat.name }}</span>
+            </a>
+          }
+          <div class="walk-videos">
+            @for (v of catTiles; track v.src) {
+              @if (v.type === 'video') {
+                <button type="button" class="walk-video-tile" [class.playing]="activeVideo() === v.src" [attr.aria-label]="i18n.text('cats.play') + ' ' + v.name" (click)="playVideo($event, v.src)">
+                  <video [src]="v.src" [controls]="activeVideo() === v.src" muted preload="metadata" playsinline [attr.aria-label]="v.name"></video>
+                  <span class="cat-name">{{ v.name }}</span>
+                  @if (activeVideo() !== v.src) {
+                    <span class="play-overlay" aria-hidden="true">▶</span>
+                  }
+                </button>
+              } @else {
+                <a class="walk-video-tile" [href]="v.src" target="_blank" rel="noopener noreferrer" [attr.aria-label]="v.name">
+                  <img [src]="v.src" [alt]="v.name">
+                  <span class="cat-name">{{ v.name }}</span>
+                </a>
+              }
+            }
+          </div>
+        }
+      </article>
+
+      <app-media-gallery [items]="catItems" [label]="i18n.text('cats.gallery')"></app-media-gallery>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>{{ i18n.text('footer.made') }}</span>
+    <span class="footer-right"><span class="footer-dot"></span>{{ i18n.text('footer.availability') }}<span class="footer-year">© {{ year }}</span></span>
+  </footer>
+</div>
